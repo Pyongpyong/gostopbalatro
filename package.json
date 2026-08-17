@@ -1,0 +1,23 @@
+{
+  "name": "gostopbalatro",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "howler": "^2.2.4",
+    "pixi.js": "^8.6.6",
+    "tweakpane": "^4.0.5"
+  },
+  "devDependencies": {
+    "@tweakpane/core": "^2.0.5",
+    "@types/howler": "^2.2.12",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "baseScorePerCard": 10,
+  "godoriMonths": [2, 4, 8],
+  "hongdanMonths": [1, 2, 3],
+  "cheongdanMonths": [6, 9, 10],
+  "chodanMonths": [4, 5, 7],
+  "yeolGroupMin": 3,
+  "ttiGroupMin": 3,
+  "piGroupMin": 3,
+  "yeolFullBonusMult": 2,
+  "rules": {
+    "high-card": { "base": 10, "mult": 0, "levelBaseStep": 3, "levelMultStep": 0 },
+    "ssangwol": { "base": 10, "mult": 1, "levelBaseStep": 4, "levelMultStep": 0 },
+    "yeol-group": { "base": 15, "mult": 1, "levelBaseStep": 5, "levelMultStep": 0 },
+    "tti-group": { "base": 15, "mult": 1, "levelBaseStep": 5, "levelMultStep": 0 },
+    "pi-group": { "base": 15, "mult": 1, "levelBaseStep": 5, "levelMultStep": 0 },
+    "bomb": { "base": 25, "mult": 2, "levelBaseStep": 8, "levelMultStep": 1 },
+    "hongdan": { "base": 30, "mult": 2, "levelBaseStep": 10, "levelMultStep": 1 },
+    "cheongdan": { "base": 30, "mult": 2, "levelBaseStep": 10, "levelMultStep": 1 },
+    "chodan": { "base": 30, "mult": 2, "levelBaseStep": 10, "levelMultStep": 1 },
+    "gwang3": { "base": 30, "mult": 2, "levelBaseStep": 10, "levelMultStep": 1 },
+    "yeolcha": { "base": 35, "mult": 2, "levelBaseStep": 10, "levelMultStep": 1 },
+    "godori": { "base": 40, "mult": 3, "levelBaseStep": 12, "levelMultStep": 1 },
+    "gwang4": { "base": 40, "mult": 3, "levelBaseStep": 12, "levelMultStep": 1 },
+    "chongtong": { "base": 50, "mult": 4, "levelBaseStep": 15, "levelMultStep": 1 },
+    "fullhouse": { "base": 55, "mult": 4, "levelBaseStep": 15, "levelMultStep": 1 },
+    "gwang5": { "base": 60, "mult": 5, "levelBaseStep": 15, "levelMultStep": 2 }
+  }
+}

@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+tsconfig.tsbuildinfo
+
+# python 카드 아트 파이프라인 — 가상환경과 중간 산출물(최종 결과는 assets/에 있음)
+py/.venv/
+py/output/
+
+# OS
+.DS_Store
+
+# Claude Code 로컬 설정(머신별 권한 등, 공유 대상 아님)
+.claude/settings.local.json

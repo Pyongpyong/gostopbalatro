@@ -1,0 +1,18 @@
+[
+  { "id": "e_dal", "name": "달", "description": "쌍월의 레벨을 1 올립니다.", "ruleIds": ["ssangwol"], "levelAmount": 1 },
+  { "id": "e_namu", "name": "나무", "description": "열끗 무리의 레벨을 1 올립니다.", "ruleIds": ["yeol-group"], "levelAmount": 1 },
+  { "id": "e_soe", "name": "쇠", "description": "피 무리의 레벨을 1 올립니다.", "ruleIds": ["pi-group"], "levelAmount": 1 },
+  { "id": "e_heuk", "name": "흙", "description": "띠 무리의 레벨을 1 올립니다.", "ruleIds": ["tti-group"], "levelAmount": 1 },
+  { "id": "e_bul", "name": "불", "description": "폭탄의 레벨을 1 올립니다.", "ruleIds": ["bomb"], "levelAmount": 1 },
+  { "id": "e_mul", "name": "물", "description": "하이카드의 레벨을 1 올립니다.", "ruleIds": ["high-card"], "levelAmount": 1 },
+  { "id": "e_ri", "name": "리", "description": "홍단의 레벨을 1 올립니다.", "ruleIds": ["hongdan"], "levelAmount": 1 },
+  { "id": "e_gam", "name": "감", "description": "청단의 레벨을 1 올립니다.", "ruleIds": ["cheongdan"], "levelAmount": 1 },
+  { "id": "e_gon", "name": "곤", "description": "초단의 레벨을 1 올립니다.", "ruleIds": ["chodan"], "levelAmount": 1 },
+  { "id": "e_geon", "name": "건", "description": "광 3장의 레벨을 1 올립니다.", "ruleIds": ["gwang3"], "levelAmount": 1 },
+  { "id": "e_hae", "name": "해", "description": "열차의 레벨을 1 올립니다.", "ruleIds": ["yeolcha"], "levelAmount": 1 },
+  { "id": "e_cheon", "name": "천", "description": "광 5장의 레벨을 1 올립니다.", "ruleIds": ["gwang5"], "levelAmount": 1 },
+  { "id": "e_taeyang", "name": "태양", "description": "광 4장의 레벨을 1 올립니다.", "ruleIds": ["gwang4"], "levelAmount": 1 },
+  { "id": "e_taeeum", "name": "태음", "description": "총통의 레벨을 1 올립니다.", "ruleIds": ["chongtong"], "levelAmount": 1 },
+  { "id": "e_soyang", "name": "소양", "description": "고도리의 레벨을 1 올립니다.", "ruleIds": ["godori"], "levelAmount": 1 },
+  { "id": "e_soeum", "name": "소음", "description": "풀하우스의 레벨을 1 올립니다.", "ruleIds": ["fullhouse"], "levelAmount": 1 }
+]

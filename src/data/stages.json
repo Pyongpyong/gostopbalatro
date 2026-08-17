@@ -1,0 +1,22 @@
+{
+  "handSize": 8,
+  "maxSelect": 5,
+  "handsPerStage": 4,
+  "discardsPerStage": 3,
+  "stages": [
+    { "target": 80, "moneyReward": 4 },
+    { "target": 130, "moneyReward": 5 },
+    {
+      "target": 200,
+      "moneyReward": 6,
+      "boss": {
+        "name": "피갈이 도깨비",
+        "description": "이 스테이지에서는 피 카드가 판정에서 무효화됩니다.",
+        "debuffs": [{ "type": "disable_category", "category": "pi" }]
+      }
+    },
+    { "target": 300, "moneyReward": 7 },
+    { "target": 450, "moneyReward": 8 },
+    { "target": 650, "moneyReward": 9 }
+  ]
+}

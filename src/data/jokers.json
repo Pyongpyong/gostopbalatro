@@ -1,0 +1,297 @@
+[
+  {
+    "id": "j_maehwa",
+    "name": "매화",
+    "description": "손을 제출할 때마다 +4 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_hand_scored", "action": "add_mult", "value": 4 }
+  },
+  {
+    "id": "j_gukhwa",
+    "name": "국화",
+    "description": "손을 제출할 때마다 +30 기본점",
+    "rarity": "common",
+    "effect": { "trigger": "on_hand_scored", "action": "add_base", "value": 30 }
+  },
+  {
+    "id": "j_danpung",
+    "name": "단풍 수집가",
+    "description": "띠 카드가 판정될 때마다 +3 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_card_scored", "condition": { "category": ["tti"] }, "action": "add_mult", "value": 3 }
+  },
+  {
+    "id": "j_dalbit_yeowoo",
+    "name": "달빛 여우",
+    "description": "광 카드가 판정될 때마다 +12 기본점",
+    "rarity": "common",
+    "effect": { "trigger": "on_card_scored", "condition": { "category": ["gwang"] }, "action": "add_base", "value": 12 }
+  },
+  {
+    "id": "j_gyeoul_kkamagwi",
+    "name": "겨울 까마귀",
+    "description": "12월 카드가 판정될 때마다 배수 ×1.5",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_card_scored", "condition": { "months": [12] }, "action": "mult_mult", "value": 1.5 }
+  },
+  {
+    "id": "j_mesari_san",
+    "name": "메아리 산",
+    "description": "이 손에서 가장 먼저 판정되는 카드가 1번 더 발동",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_card_scored", "condition": { "cardPosition": "first" }, "action": "add_trigger", "value": 1 }
+  },
+  {
+    "id": "j_ssangdung_nabi",
+    "name": "쌍둥이 나비",
+    "description": "쌍월·폭탄·총통(같은 월 조합)이 판정될 때 그 카드들이 1번씩 더 발동",
+    "rarity": "uncommon",
+    "effect": {
+      "trigger": "on_card_scored",
+      "condition": { "ruleIds": ["ssangwol", "bomb", "chongtong"] },
+      "action": "add_trigger",
+      "value": 1
+    }
+  },
+  {
+    "id": "j_geoulmot",
+    "name": "거울못",
+    "description": "왼쪽 조커의 효과를 그대로 대신 발동",
+    "rarity": "rare",
+    "effect": { "trigger": "copy_adjacent", "direction": "left" }
+  },
+  {
+    "id": "j_geurimja",
+    "name": "그림자",
+    "description": "오른쪽 조커의 효과를 그대로 대신 발동",
+    "rarity": "rare",
+    "effect": { "trigger": "copy_adjacent", "direction": "right" }
+  },
+  {
+    "id": "j_manwol",
+    "name": "만월",
+    "description": "광 5장으로 판정되면 배수 ×3",
+    "rarity": "rare",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["gwang5"] }, "action": "mult_mult", "value": 3 }
+  },
+  {
+    "id": "j_gwang_sanyanggun",
+    "name": "빛무리 사냥꾼",
+    "description": "광 카드가 판정될 때마다 +3 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_card_scored", "condition": { "category": ["gwang"] }, "action": "add_mult", "value": 3 }
+  },
+  {
+    "id": "j_yeol_naguene",
+    "name": "기러기 나그네",
+    "description": "열끗 카드가 판정될 때마다 +3 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_card_scored", "condition": { "category": ["yeol"] }, "action": "add_mult", "value": 3 }
+  },
+  {
+    "id": "j_pi_jwapan",
+    "name": "저잣거리 좌판",
+    "description": "피 카드가 판정될 때마다 +3 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_card_scored", "condition": { "category": ["pi"] }, "action": "add_mult", "value": 3 }
+  },
+  {
+    "id": "j_jjak_jingjo",
+    "name": "짝맞음의 징조",
+    "description": "쌍월(같은 월 카드 2장)이 성립하면 +8 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["ssangwol"] }, "action": "add_mult", "value": 8 }
+  },
+  {
+    "id": "j_ikkkin_biseok",
+    "name": "이끼 낀 비석",
+    "description": "손을 제출할 때마다 배수 ×3, 1/1000 확률로 파괴되어 사라짐",
+    "rarity": "rare",
+    "effect": { "trigger": "on_hand_scored", "action": "mult_mult", "value": 3, "destroyChance": 0.001 }
+  },
+  {
+    "id": "j_siduneun_maehwa",
+    "name": "시들어가는 매화",
+    "description": "손을 제출할 때마다 +15 배수, 1/6 확률로 파괴되어 사라짐",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_hand_scored", "action": "add_mult", "value": 15, "destroyChance": 0.1667 }
+  },
+  {
+    "id": "j_jeonyeok_noeul",
+    "name": "저녁노을",
+    "description": "이 손에서 가장 마지막에 판정되는 카드가 1번 더 발동",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_card_scored", "condition": { "cardPosition": "last" }, "action": "add_trigger", "value": 1 }
+  },
+  {
+    "id": "j_yet_munseo",
+    "name": "옛 문서",
+    "description": "1·2·3·5·8월 카드가 판정될 때마다 +8 배수",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_card_scored", "condition": { "months": [1, 2, 3, 5, 8] }, "action": "add_mult", "value": 8 }
+  },
+  {
+    "id": "j_mokjoheun_naguene",
+    "name": "몫 좋은 나그네",
+    "description": "스테이지 시작 시 제출 횟수 +2",
+    "rarity": "rare",
+    "effect": { "trigger": "on_stage_start", "action": "add_hand_count", "value": 2 }
+  },
+  {
+    "id": "j_gokganjigi",
+    "name": "곳간지기",
+    "description": "스테이지 시작 시 버리기 횟수 +2",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_stage_start", "action": "add_discard_count", "value": 2 }
+  },
+  {
+    "id": "j_jangdolbaengi",
+    "name": "장돌뱅이",
+    "description": "손을 제출할 때마다 +2냥",
+    "rarity": "common",
+    "effect": { "trigger": "on_hand_scored", "action": "add_money", "value": 2 }
+  },
+  {
+    "id": "j_bitmuri_bobusang",
+    "name": "빛무리 보부상",
+    "description": "광 카드가 판정될 때마다 +1냥",
+    "rarity": "common",
+    "effect": { "trigger": "on_card_scored", "condition": { "category": ["gwang"] }, "action": "add_money", "value": 1 }
+  },
+  {
+    "id": "j_pigari_geoganggun",
+    "name": "피갈이 거간꾼",
+    "description": "피 카드가 판정될 때마다 +1냥",
+    "rarity": "common",
+    "effect": { "trigger": "on_card_scored", "condition": { "category": ["pi"] }, "action": "add_money", "value": 1 }
+  },
+  {
+    "id": "j_woljo_noreumggun",
+    "name": "월조 노름꾼",
+    "description": "쌍월·폭탄·총통(같은 월 조합)이 성립하면 +5냥",
+    "rarity": "uncommon",
+    "effect": {
+      "trigger": "on_hand_scored",
+      "condition": { "ruleIds": ["ssangwol", "bomb", "chongtong"] },
+      "action": "add_money",
+      "value": 5
+    }
+  },
+  {
+    "id": "j_saecham_bongtu",
+    "name": "새참 봉투",
+    "description": "스테이지 시작 시 +3냥",
+    "rarity": "common",
+    "effect": { "trigger": "on_stage_start", "action": "add_money", "value": 3 }
+  },
+  {
+    "id": "j_hongdan_suhoja",
+    "name": "홍단 수호자",
+    "description": "홍단이 성립하면 +6 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["hongdan"] }, "action": "add_mult", "value": 6 }
+  },
+  {
+    "id": "j_cheongdan_suhoja",
+    "name": "청단 수호자",
+    "description": "청단이 성립하면 +6 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["cheongdan"] }, "action": "add_mult", "value": 6 }
+  },
+  {
+    "id": "j_chodan_suhoja",
+    "name": "초단 수호자",
+    "description": "초단이 성립하면 +6 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["chodan"] }, "action": "add_mult", "value": 6 }
+  },
+  {
+    "id": "j_godori_sanyanggun",
+    "name": "고도리 사냥꾼",
+    "description": "고도리가 성립하면 +10 배수",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["godori"] }, "action": "add_mult", "value": 10 }
+  },
+  {
+    "id": "j_yeolcha_gigwansa",
+    "name": "열차 기관사",
+    "description": "열차가 성립하면 배수 ×1.6",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["yeolcha"] }, "action": "mult_mult", "value": 1.6 }
+  },
+  {
+    "id": "j_pungyoroun_bam",
+    "name": "풍요로운 밤",
+    "description": "풀하우스가 성립하면 +18 배수",
+    "rarity": "rare",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["fullhouse"] }, "action": "add_mult", "value": 18 }
+  },
+  {
+    "id": "j_gwang4_gamsikga",
+    "name": "광 4장 감식가",
+    "description": "광 4장이 성립하면 배수 ×1.8",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["gwang4"] }, "action": "mult_mult", "value": 1.8 }
+  },
+  {
+    "id": "j_gwang3_gamsikga",
+    "name": "광 3장 감식가",
+    "description": "광 3장이 성립하면 +6 배수",
+    "rarity": "common",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["gwang3"] }, "action": "add_mult", "value": 6 }
+  },
+  {
+    "id": "j_chongtong_daejanggun",
+    "name": "총통 대장군",
+    "description": "총통이 성립하면 배수 ×2.2",
+    "rarity": "rare",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["chongtong"] }, "action": "mult_mult", "value": 2.2 }
+  },
+  {
+    "id": "j_jeongwol_hak",
+    "name": "정월 학",
+    "description": "1월 카드가 판정될 때마다 +10 기본점",
+    "rarity": "common",
+    "effect": { "trigger": "on_card_scored", "condition": { "months": [1] }, "action": "add_base", "value": 10 }
+  },
+  {
+    "id": "j_beotkkot_geuneul",
+    "name": "벚꽃 그늘",
+    "description": "3월 카드가 판정될 때마다 +3 배수",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_card_scored", "condition": { "months": [3] }, "action": "add_mult", "value": 3 }
+  },
+  {
+    "id": "j_gireogi_pyeondae",
+    "name": "기러기 편대",
+    "description": "8월 카드가 판정될 때마다 +10 기본점",
+    "rarity": "common",
+    "effect": { "trigger": "on_card_scored", "condition": { "months": [8] }, "action": "add_base", "value": 10 }
+  },
+  {
+    "id": "j_odong_bonghwang",
+    "name": "오동나무 봉황",
+    "description": "11월 카드가 판정될 때마다 배수 ×1.5",
+    "rarity": "rare",
+    "effect": { "trigger": "on_card_scored", "condition": { "months": [11] }, "action": "mult_mult", "value": 1.5 }
+  },
+  {
+    "id": "j_seonbongjang",
+    "name": "선봉장",
+    "description": "이 손에서 가장 먼저 판정되는 카드가 광이면 +5 배수",
+    "rarity": "common",
+    "effect": {
+      "trigger": "on_card_scored",
+      "condition": { "category": ["gwang"], "cardPosition": "first" },
+      "action": "add_mult",
+      "value": 5
+    }
+  },
+  {
+    "id": "j_mugeun_seochal",
+    "name": "묵은 서찰",
+    "description": "하이카드로 판정되면 +20 기본점",
+    "rarity": "uncommon",
+    "effect": { "trigger": "on_hand_scored", "condition": { "ruleIds": ["high-card"] }, "action": "add_base", "value": 20 }
+  }
+]
