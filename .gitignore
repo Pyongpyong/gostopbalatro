@@ -14,3 +14,8 @@ py/output/
 
 # Claude Code 로컬 설정(머신별 권한 등, 공유 대상 아님)
 .claude/settings.local.json
+prompt.txt
+
+# 화투 카드 아트 원본(용량 큼, py/ 파이프라인으로 재생성 가능)
+assets/card.svg
+assets/cards/
